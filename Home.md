@@ -12,8 +12,8 @@ If a player disconnects mid-game, the match is ended.
 
 **Gameplay:**
 A match consists of 3 rounds. Each round, every player has one roll with the dice (he/she can type “!roll” once each round). Upon rolling the dice, the turn goes to the next player. When the last player has rolled the dice thrice, the match is over and the winner is found. The winner is the player with the highest sum of the three rolls. If two or more players end up with the same amount of points, no winner is found, and instead the match is concluded a draw.
-  
-  
+
+
 
 **Disclaimer**
 
