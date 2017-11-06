@@ -1,6 +1,6 @@
 _Welcome to the dicegame-server wiki!_
 
-To start the application, first download “Server.exe” and “Client.exe”, and then run the files in that order. When a client is run, it automatically connects to the server. The server allows for multiple clients to connect at once. The communication protocol used is TCP.
+To start the application, first download “Server.exe” and “Client.exe”, and then run the files in that order. When a client is run, it automatically connects to the server. The server allows for multiple clients to connect at once. The communication protocol used is Transmission Control Protocol (TCP). TCP is a connection-oriented protocol. As it checks for errors, it secures that all data sent arrives, and that it arrives in the same order in which it was sent.
 
 **Features:**
 Each client is assigned a unique ID automatically; the ID is an integer set to 1 plus the number of clients that have connected to the server before.
