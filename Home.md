@@ -13,7 +13,8 @@ If a player disconnects in the middle of a game, the match is ended and the rema
 **Gameplay:**
 A match consists of 3 rounds. Each round, every player has one roll with a dice (the player can type `!roll` once for each round). Upon rolling the dice, the turn goes to the next player. When the last player has rolled the dice thrice, the match is over, and the winner is found. The winner is the player with the highest sum of the three rolls. If two or more players end up with the same amount of points, no winner is found, and instead the match concludes in a draw.
 
-![Sequence diagram showing the basics of how our server and client network works](https://raw.githubusercontent.com/Andrugles/dicegame-server/master/sequence-diagram.png)
+![](https://raw.githubusercontent.com/Andrugles/dicegame-server/master/sequence-diagram.png)
+_Sequence diagram showing the basics of how our server and client network works_
 
 **Disclaimer**
 
