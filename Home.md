@@ -15,6 +15,7 @@ A match consists of 3 rounds. Each round, every player has one roll with the dic
 
 
 
+
 **Disclaimer**
 
 The ticket system wasn't used, as all group members sat together in the same room while making this project, and as such just explained our problems to eachother in person. The main problems were about which features needed to be added, and using the ticket system was deemed inefficient for this.
